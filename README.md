@@ -19,7 +19,7 @@ else if (en) count <= count + 1;   // increments, wraps 1111 -> 0000
 else count <= count;                // holds present value
 
 ## Design / RTL Program
-
+![image](https://github.com/lakshika180928/Exp-7--Upcounter/blob/main/Screenshot%202026-12-01%20185219.png)
 
 
 ## Testbench Program
