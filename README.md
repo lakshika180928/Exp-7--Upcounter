@@ -24,7 +24,7 @@ else count <= count;                // holds present value
 
 ## Testbench Program
 ![image](https://github.com/lakshika180928/Exp-7--Upcounter/blob/main/Screenshot%202026-12-01%20185239.png)
-
+![image](https://github.com/lakshika180928/Exp-7--Upcounter/blob/main/Screenshot%202026-12-01%20185302.png)
 
 
 ## Operation / Truth Table
