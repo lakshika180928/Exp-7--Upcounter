@@ -89,7 +89,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-
+![image](https://github.com/lakshika180928/Exp-7--Upcounter/blob/main/Screenshot%202026-12-01%20185321.png)
 
 ## Viva-Voce Questions
 
